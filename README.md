@@ -1,23 +1,29 @@
 # Proyecto iroom
 
-Práctica de desarrollo web (CSS, HTML)
+Práctica de desarrollo web 
 ## Miembros del grupo
 
 Laura Gómez Tokarz
+
 María Hernández González
 
 ## Titulación
-INgeniería Telemática
+Ingeniería Telemática
 ## Horario de laboratorio
 Jueves 10:00-12:00
 
 ## Descripción
 Página web que recoge y muestro los datos de una habitación inteligente a través de varios sensores.
-
-## Contenido
-- "index.html": página principal
-- "config.html": página de configuración de los sensores y formulario
-- "minombre.html": almacenamiento del nombre del usuario
+## Estructura
+El proyecto se divide en carpetas con el contenido de las diferentes prácticas:
+- P1/ HTML y CSS
+- P2/ JavaScript
+- P3/ JQuery y AJAX
+- P5/ Progrmación en el servidor
+## Contenido de P5
+- emulador/: contiene el archivo para  generar los datos de los sensores
+- iroom/: contiene la aplicación y las distintas páginas que la conforman
+- test/: contiene los archivos necesarios para realizar pruebas de funcionamiento
 - "iroom.css": hoja de estilos
 
 ## Tecnologías
@@ -25,6 +31,10 @@ Página web que recoge y muestro los datos de una habitación inteligente a trav
 - HTML
 - CSS
 - JavaScript
+- Ajax
+- SQL
+- Python
+
 
 ## Servidor
 
