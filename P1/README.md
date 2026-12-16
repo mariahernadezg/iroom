@@ -1,6 +1,15 @@
 # Proyecto iroom
 
 Práctica de desarrollo web (CSS, HTML)
+## Miembros del grupo
+
+Laura Gómez Tokarz
+María Hernández González
+
+## Titulación
+INgeniería Telemática
+## Horario de laboratorio
+Jueves 10:00-12:00
 
 ## Descripción
 Página web que recoge y muestro los datos de una habitación inteligente a través de varios sensores.
@@ -22,7 +31,3 @@ Página web que recoge y muestro los datos de una habitación inteligente a trav
 La aplicación se ha desplegado en un servidor Apache mediante un
 host virtual.
 
-## Autoras
-
-Laura Gómez Tokarz
-María Hernández González
