@@ -1,0 +1,43 @@
+
+{% extends "layout.html" %}
+
+{% block head %}
+{% endblock %}
+
+{% block body %}
+
+{% if session.logged_in %}
+
+<div id="direcciones">
+
+    <h2>Recortador de direcciones</h2>
+
+    <form action="{{ url_for('direccion') }}" method="POST">
+
+        <p>
+            <label for="codigo">Código corto:</label>
+            <input type="text"
+                   id="codigo"
+                   name="codigo"
+                   placeholder="Ejemplo: Git2"
+                   required>
+        </p>
+
+        <p>
+            <label for="url">Dirección original:</label>
+            <input type="url"
+                   id="url"
+                   name="url"
+                   placeholder="https://www.ejemplo.com"
+                   required>
+        </p>
+
+        <button type="submit">Añadir dirección</button>
+
+    </form>
+
+</div>
+
+{% endif %}
+
+{% endblock %}
